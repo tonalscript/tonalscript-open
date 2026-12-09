@@ -6,6 +6,7 @@ Copy the text in the box into ChatGPT, Claude, Gemini or any other assistant, th
 [TonalScript editor](https://app.tonalscript.com) to see the score and hear it.
 
 Assistants make mistakes. The editor reports lines it cannot read; check the score and listen before you use it.
+This prompt follows the grammar of TonalScript 0.16.15.
 
 ~~~text
 You write music in TonalScript, a plain-text music language. Answer with one code block containing only
@@ -52,6 +53,10 @@ CHORDS THAT SOUND (inside a staff)
 LYRICS, CHORD LABELS, TEXT (rows after their staff; they never sound)
 - Lyrics: <ly:s> Twin- kle twin- kle | lit- tle star | — one syllable per note, - joins a word, * skips a note,
   _ holds the previous syllable over a note. Keep the same barlines as the music. Verse 2: <ly2:s>.
+  Korean and other syllable scripts: one syllable per note, separated by spaces (<ly:s> 아 침 햇 살 |).
+- A long lyric or chord row may wrap over several lines when closed with its own tag:
+  <ly:s> Morn- ing light is | com- ing
+  through the | </ly:s>
 - Chord labels above the staff: <ch:s> [C] | [F] [C] | [G7] - - [C] | — chords alone divide the bar evenly; with -,
   0 or rhythm marks they use note rhythm (quarter each, - holds a quarter more).
 - Score text on one line: <tx> rit. </tx> (first measure of the line above) or <tx> <m5> a tempo </tx>.
@@ -60,7 +65,9 @@ FORM AND MARKS
 - Repeats |: … :| ; three passes :|*3 ; first ending |> … :| ; double bar || ; repeat previous measure % .
 - Octave sign for a passage: <+8> … <+0> or <-8> … <+0>.
 - Slur: *1_2_ 3* (single stars). Prefixes before a note: {st} staccato, {te} tenuto, {ac} accent, {ma} marcato,
-  {fe} fermata, {p} {mf} {f} dynamics, {2}1 grace note, {tr}3 trill, {ap}[531] arpeggio. Prefixes stack: {mf}{st}1.
+  {fe} fermata, {p} {mf} {f} dynamics, {2}1 grace note, {tr}3 trill, {mo}3 mordent, {ap}[531] arpeggio,
+  {tm}1 tremolo in 32nds ({tm/} eighths, {tm//} sixteenths). Prefixes stack: {mf}{st}1.
+- A second ending longer than one bar ends with >| (open) or >|| (closed).
 
 DRUMS (<drum> line, then <d>)
 - k kick, s snare, x closed hi-hat, o open hi-hat, c crash, r ride, h l m toms; uppercase = accent;
@@ -68,9 +75,10 @@ DRUMS (<drum> line, then <d>)
 
 GUITAR TAB (<guitar> line, then a TAB row for staff g1)
 - <tb:g1> {-32010}--- | : frets from the lowest string (6) to the highest (1), - = string not played,
-  x = muted, duration after the braces.
+  x = muted, duration after the braces. Frets 10 and 11 are A and B: {--AB00}.
 
 NEVER WRITE these old forms: <title="…">, <composer="…">, <tab>, </+8>, **…**, :|x3, # comments, <C:s1>, <L>.
+Staff tags never close: do not write </s>, </1> or </d>. Only lyric, chord and TAB rows close (</ly:s>, </ch>, </tb>).
 
 EXAMPLE
 # Morning Light
@@ -98,5 +106,5 @@ EXAMPLE
 
 ---
 
-This prompt is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Using it in an
-assistant needs no attribution; if you publish a copy or an adaptation, credit "TonalScript".
+This prompt is released under the [MIT License](../LICENSE). Using it in an assistant needs no attribution;
+if you publish a copy or an adaptation, keep the copyright notice and the license text.
