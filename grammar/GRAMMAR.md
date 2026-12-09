@@ -399,7 +399,7 @@ These older forms are not grammar. The editor converts them once when an old fil
 
 ---
 
-TonalScript grammar © 2026 TonalScript. This document is licensed under
+TonalScript grammar © 2026 the TonalScript project. This document is licensed under
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 You may share and adapt it, also commercially, with attribution. The names "TonalScript" and "Tonal Pad" are not
 licensed by it.
