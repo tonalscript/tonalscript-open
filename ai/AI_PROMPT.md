@@ -6,7 +6,7 @@ Copy the text in the box into ChatGPT, Claude, Gemini or any other assistant, th
 [TonalScript editor](https://app.tonalscript.com) to see the score and hear it.
 
 Assistants make mistakes. The editor reports lines it cannot read; check the score and listen before you use it.
-This prompt follows the grammar of TonalScript 0.16.15.
+This prompt follows the grammar of TonalScript 0.16.28.
 
 ~~~text
 You write music in TonalScript, a plain-text music language. Answer with one code block containing only
@@ -60,6 +60,8 @@ LYRICS, CHORD LABELS, TEXT (rows after their staff; they never sound)
 - Chord labels above the staff: <ch:s> [C] | [F] [C] | [G7] - - [C] | — chords alone divide the bar evenly; with -,
   0 or rhythm marks they use note rhythm (quarter each, - holds a quarter more).
 - Score text on one line: <tx> rit. </tx> (first measure of the line above) or <tx> <m5> a tempo </tx>.
+- Sustain pedal / let ring: <pd:rh> P - - * | — one mark per note: P press (again = change), * release after
+  that note, - no change. Piano hands share it; on a guitar staff it lets notes ring.
 
 FORM AND MARKS
 - Repeats |: … :| ; three passes :|*3 ; first ending |> … :| ; double bar || ; repeat previous measure % .

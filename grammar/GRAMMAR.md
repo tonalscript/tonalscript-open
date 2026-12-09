@@ -243,6 +243,7 @@ Data rows follow the staff they belong to. A target after `:` names the staff ex
 | `<ch> …` | Chord symbols shown above the staff. Silent. |
 | `<fn> …` | Functions shown as Roman numerals below the staff. Silent. |
 | `<tx> … </tx>` | Text on the score, on one line. |
+| `<pd> …` | Sustain pedal (piano) or let ring (guitar), one mark per note. Silent data. |
 | `<tb:g1> …` | Guitar TAB for staff `g1` (section 11). |
 
 **Lyrics.** Separate syllables with spaces and keep the barlines of the music. A trailing hyphen joins a word
@@ -258,6 +259,20 @@ in a `<ch>` row `D` is the D major chord.
 
 **Score text.** `<tx> rit. </tx>` on its own line goes on the first measure of the music line above;
 `<tx> <m5> a tempo </tx>` names the measure. Inside a music line it marks that beat.
+
+**Pedal.** A `<pd>` row holds one mark per note attack: `P` presses the sustain pedal at that note (written
+again while it is down, it changes the pedal), `*` releases it after that note and `-` leaves it as it is.
+`|` may separate bars. On a piano both hands share the pedal and it prints as Ped. brackets; on a guitar staff the
+same row lets the notes ring. Playback, MIDI export and MIDI out follow it (CC64). It never changes the notes.
+
+```tonalscript
+<tempo=84> <4/4> <1=C>
+<p>
+<m1>
+<rh> 1 2 3 4 | 5 6 7 1̇ |
+<pd:rh> P - - * | P - P - |
+<lh> 1̣ - - - | 5̣ - - - |
+```
 
 **Multi-line rows.** A lyric or chord row closed with its own tag and a slash may wrap over several lines and
 reads as one row: `<ly:1> …` … `</ly:1>`, `<ch> …` … `</ch>`. Staff tags never close.
