@@ -8,7 +8,7 @@ This repository shares three parts of it openly.
 
 | | What it is | License |
 | --- | --- | --- |
-| [**Tonal Pad**](tonal-pad/) | Your computer keyboard as a MIDI instrument. Play scale degrees and harmonic functions with live Roman numerals, send them to any MIDI port, step-record and save a MIDI file. Press `` ` `` for the TonalScript drum pad. A mini window works as a controller beside your DAW. [Try it](tonal-pad/index.html). | MIT |
+| [**Tonal Pad**](tonal-pad/) | Your computer keyboard as a MIDI instrument. Play scale degrees and chords by German function theory (T, S, D, Tp, DD) with live Roman numerals, send them to any MIDI port, step-record and save a MIDI file. Press `` ` `` for the TonalScript drum pad. A mini window works as a controller beside your DAW. [Try it](tonal-pad/index.html). | MIT |
 | [**Grammar**](grammar/GRAMMAR.md) | The TonalScript language: notes, rhythm, chords and functions, staves, lyrics, form, drums and TAB. | CC BY 4.0 |
 | [**AI prompt**](ai/AI_PROMPT.md) | A prompt that teaches ChatGPT, Claude, Gemini and other assistants to write TonalScript. | CC BY 4.0 |
 
