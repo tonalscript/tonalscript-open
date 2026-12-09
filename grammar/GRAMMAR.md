@@ -164,7 +164,7 @@ A capital relation letter gives a major chord, a small one a minor chord. Rules:
 - Relation letters do not repeat: `Tpp` is not a chord.
 - Rhythm comes after the path: `T_` is an eighth-note chord, `T_S_D_` three eighth-note chords.
 
-**Colour and sevenths**, written after the path:
+**Color and sevenths**, written after the path:
 
 | Write | Chord on C |
 | --- | --- |
