@@ -230,6 +230,28 @@ A number after the letter names another staff of that kind (`<s2>`, `<rh2>`). A 
 <lh> 18 58 18 58 | 18--- |
 ```
 
+### Continuo layers
+
+A layer can take its bass from another layer: write `bass=` and the layer's name in the layer tag. Each function
+written without a top note, bass or figure then stands over the note sounding in that bass layer when it starts,
+and that bass note chooses the inversion (root, third, fifth or seventh; any other note keeps root position). The
+layer plays three upper voices in close position from F3 upward; the bass layer alone plays the bass.
+
+```tonalscript
+<4/4> <1=C>
+<p>
+<rh> 5 4 3 2 | 3 2 2 1 |
+<rh.2 bass=lh> T-- T | S D T- |
+<lh> 18 18 18 38 | 48 58 18- |
+```
+
+Here the second `T` sits over E3 and becomes `T,`. A `D` over the seventh (F under G) reads V⁴₂. Functions with
+written numbers or a figure keep them exactly. Write `bass=` once; later lines may use the plain `<rh.2>`. Smart
+voicing (`<voicing=full>`, `<voicing=shell>`) still chooses among the voicings over that bass.
+
+Chord labels follow the same rule everywhere: when another staff's bass is the seventh of a written chord, the
+analysis reads the seventh chord.
+
 Each staff keeps its own timeline. Measure tags line staves up: write `<m2>` before the second measure of each
 staff, or put a standalone `<m2>` line before the staves of that system.
 
