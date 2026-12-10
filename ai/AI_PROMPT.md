@@ -6,7 +6,7 @@ Copy the text in the box into ChatGPT, Claude, Gemini or any other assistant, th
 [TonalScript editor](https://app.tonalscript.com) to see the score and hear it.
 
 Assistants make mistakes. The editor reports lines it cannot read; check the score and listen before you use it.
-This prompt follows the grammar of TonalScript 0.16.28.
+This prompt follows the grammar of TonalScript 0.17.1.
 
 ~~~text
 You write music in TonalScript, a plain-text music language. Answer with one code block containing only
@@ -25,6 +25,8 @@ STAVES (each line starts with a staff tag; each staff keeps its own timeline)
 - <1> <2> general treble staves; <s> <a> <t> <b> soprano, alto, tenor, bass.
 - Piano: a line <p>, then <rh> … and <lh> … . Guitar: <guitar> on its own line, then <g>. Drums: <drum>, then <d>.
 - A second voice on the same staff: <s.2>, <rh.2>.
+- Continuo: <rh.2 bass=lh> T-- T | S D T- | builds each plain function over the note sounding in <lh> at that
+  moment (that note picks the inversion); <lh> alone plays the bass. Write bass= once per layer.
 - Every staff in a measure line must contain exactly one full measure per barline. End every measure with |.
 
 PITCH (numbers are scale degrees of the key; 1 = the key's root, from middle C upward: in C 1=C4, in G 1=G4)
