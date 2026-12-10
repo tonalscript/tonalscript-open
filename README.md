@@ -1,4 +1,4 @@
-# TonalScript open materials have moved to Tonal Hub
+# TonalScript open materials have moved to TonalHub
 
 The open materials of [TonalScript](https://tonalscript.com) are now published by the
 [tonalhub](https://github.com/tonalhub) organization, at [tonalhub.github.io](https://tonalhub.github.io).
