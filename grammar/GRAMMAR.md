@@ -420,6 +420,10 @@ The editor shows some marks as combining symbols. Both spellings mean the same t
 | `T8` / `T88` | `Ṭ` / `T̤` |
 | `T~` | `T̃` |
 
+An accidental is stored as one combining stroke in the accidental position, whatever order it was typed in:
+`4#9`, `49#` and `4̇#` all become `4̸̇`; `3b9` becomes `3̶̇`. To search a saved file for sharps or flats, search
+for the stroke (U+0338 sharp, U+0336 flat).
+
 ## 14. Retired spellings
 
 These older forms are not grammar. The editor converts them once when an old file opens; do not write them.
